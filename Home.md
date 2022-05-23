@@ -8,7 +8,9 @@ Uno de los objetivos de esta actividad era utilizar diferentes estrategias de ge
 
 Un método utilizado consiste en la elaboración de un archivo .json en la carpeta fixtures con diferentes arrays de los datos necesarios para las pruebas. Algunos de los datos donde se observó ventaja en el uso de este tipo de generación de datos fueron:
 * En datos como la contraseña y el usuario de ingreso, no se utilizaron varios datos en un array sino solo uno para evitar errores en las pruebas, por ejemplo en algunas del login.
-* Datos como varios caracteres especiales seguidos, los cuales pueden ser difíciles de generar con un faker.
+* Datos como varios caracteres especiales seguidos, los cuales pueden ser difíciles de generar con un faker. 
+* Facilidad para el formato especial de algunos campos, Por ejemplo, el caso del formato RGB que la librería Faker incluye con el símbolo #
+
 
 ## Estrategia pool de datos pseudo aleatorio dinámico:
 
@@ -21,3 +23,5 @@ Un método utilizado consiste en la creación de una función que genera los poo
 Para la generación de datos aleatorios se utilizaba directamente el faker en el campo a evaluar generando el tipo de dato necesario. Este tipo de estrategia es ideal para datos en los cuales no es tan relevante el contenido del campo o no afecte otras funcionalidades. Algunos de los datos donde se observó ventaja en el uso de este tipo de generación de datos fueron:
 * En datos como los que usan límite máximo de caracteres (ej: 250, o 500), ya que se puede fácilmente crear un random de la cantidad de caracteres necesaria
 * En el uso de datos numéricos
+* La generación es sencilla 
+* En desventaja se considera que no se puede referenciar luego la misma variable
