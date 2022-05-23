@@ -16,7 +16,7 @@ Un método utilizado consiste en la creación de una función que genera los poo
 * En datos como correos con más de 75 caracteres donde la longitud se podía obtener con un random de esa cantidad de letras pero se requiere que tenga la estructura de un correo lo cual es más complicado en un faker (ej: dlkgndf@correo.com, con una longitud de 75 caracteres)
 * Para tener un poco más de control con la generación de pool diferentes del mismo tipo de dato como por ejemplo en datos como contraseñas que se desea que sean diferentes pero aleatorias, ya que si son completamente aleatorias existe la baja probabilidad de que salga la misma.
 
-# Estrategia datos aleatorios:
+## Estrategia datos aleatorios:
 
 Para la generación de datos aleatorios se utilizaba directamente el faker en el campo a evaluar generando el tipo de dato necesario. Este tipo de estrategia es ideal para datos en los cuales no es tan relevante el contenido del campo o no afecte otras funcionalidades. Algunos de los datos donde se observó ventaja en el uso de este tipo de generación de datos fueron:
 * En datos como los que usan límite máximo de caracteres (ej: 250, o 500), ya que se puede fácilmente crear un random de la cantidad de caracteres necesaria
